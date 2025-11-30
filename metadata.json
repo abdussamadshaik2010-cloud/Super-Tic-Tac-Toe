@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Super Tic-Tac-Toe",
+  "description": "An advanced strategy version of Tic-Tac-Toe where every move dictates the next battleground.",
+  "requestFramePermissions": []
+}
